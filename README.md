@@ -69,7 +69,8 @@ python -m venv .venv && .venv/bin/pip install -e ".[dev]"
 data/             a release of usports-xc-data: results, races, meets, athletes, teams
 models/           baseline, seb, elo, ssm (v3, v4), ssm_squad (v5), the walk-forward evaluation, params/
 scripts/          evaluate.py, build_ratings.py
-predictions/      every model's championship predictions per window, summary.csv, per_race.csv
+predictions/      one table per model (v3.csv, v5.csv, elo.csv ...): every championship, its error and the
+                  predicted vs actual winner; summary.csv; runners/ has every runner's predicted and actual place
 ratings/          the published v5 ratings: runner and team CSVs and the workbook
 documentation/    writeup, data, one page per model, benchmarks, results appendix, pre-registrations, glossary
 tests/
