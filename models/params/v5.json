@@ -1,0 +1,17 @@
+{
+ "tuned_on": "v4 settings; squad prior and its SD tuned on 2011-2023 championship targets",
+ "models": {
+  "ssm_v5": {
+   "family": "ssm_squad",
+   "params": {
+    "noise": 0.012,
+    "drift_ratio": 4.0,
+    "season_ratio": 0.0,
+    "debut_ratio": 16.0,
+    "huber": 1.25,
+    "deb_w": 1.0,
+    "sq_sd_mult": 0.4
+   }
+  }
+ }
+}

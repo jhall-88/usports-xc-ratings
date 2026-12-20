@@ -1,0 +1,41 @@
+{
+ "tuned_on": "2011-2019 championship targets (2010 as burn-in)",
+ "models": {
+  "ssm": {
+   "family": "ssm",
+   "params": {
+    "noise": 0.009,
+    "drift_ratio": 4.0,
+    "season_ratio": 0.0,
+    "debut_ratio": 64.0,
+    "huber": 1.6666666666666667
+   }
+  },
+  "elo": {
+   "family": "elo",
+   "params": {
+    "k": 900,
+    "k_ratio": 2,
+    "field_exp": 1.0,
+    "prior": "flat",
+    "carryover": 1.0
+   }
+  },
+  "seb": {
+   "family": "seb",
+   "params": {
+    "K": "800/600",
+    "field": "usports",
+    "carryover": 1.0
+   }
+  },
+  "baseline_mean": {
+   "family": "baseline_mean",
+   "params": {}
+  },
+  "baseline_last": {
+   "family": "baseline_last",
+   "params": {}
+  }
+ }
+}

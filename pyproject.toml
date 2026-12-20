@@ -1,0 +1,17 @@
+[project]
+name = "usports-xc-ratings"
+version = "5.0"
+description = "Ratings and race predictions for U SPORTS cross-country"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas==3.1.1",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "openpyxl==3.1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

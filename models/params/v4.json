@@ -1,0 +1,15 @@
+{
+ "tuned_on": "2011-2023 championship targets",
+ "models": {
+  "ssm_v4": {
+   "family": "ssm",
+   "params": {
+    "noise": 0.012,
+    "drift_ratio": 4.0,
+    "season_ratio": 0.0,
+    "debut_ratio": 16.0,
+    "huber": 1.25
+   }
+  }
+ }
+}
